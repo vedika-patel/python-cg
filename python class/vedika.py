@@ -1,0 +1,1 @@
+print("modul file name:",__name__)
