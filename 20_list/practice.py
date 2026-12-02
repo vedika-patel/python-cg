@@ -59,3 +59,16 @@ for row in matrix:
         print(col,end=" ")
     print()
 #Q-13
+
+matrix = [
+    [1, 2],
+    [3, 4]
+]
+total = 0
+for row in matrix:
+    for element in row:
+        total += element
+print("Matrix:", matrix)
+print("Sum of all elements:", total)
+##Q-14
+
