@@ -52,6 +52,23 @@ list=[
 ]
 for i in list:
     print(sum(i))
-Q-15
-
-
+# Q-15
+matrix1 = [
+    [1, 2],
+    [3, 4]
+]
+matrix2 = [
+    [5, 6],
+    [7, 8]
+]
+result = []
+for i in range(2):
+    row = []
+    for j in range(2):
+        total = matrix1[i][j] + matrix2[i][j]
+        row.append(total)
+    result.append(row)
+for i in range(2):
+    for j in range(2):
+        print(result[i][j], end=" ")
+    print()
