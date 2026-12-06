@@ -46,14 +46,14 @@
 #     for j in range(col):
 #         print(matrix[i][j],end=" ")
 #     print()    
-num={1,2,3,4,5}
-num.add(10)
-num.add(50)
-print(num)
-if 5 in num:
-  num.remove(3)
-num.discard(10)
-print(num)
-print("10" in num)
-result=num.clear()
-print(result)
+# num={1,2,3,4,5}
+# num.add(10)
+# num.add(50)
+# print(num)
+# if 5 in num:
+#   num.remove(3)
+# num.discard(10)
+# print(num)
+# print("10" in num)
+# result=num.clear()
+# print(result)
