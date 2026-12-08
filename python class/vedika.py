@@ -57,3 +57,42 @@
 # print("10" in num)
 # result=num.clear()
 # print(result)
+# numbers = {10, 20, 30}
+# numbers.remove(20)
+# numbers.discard(99)  # No error, even though 99 is missing
+# print(numbers)       # {10, 30} (order may vary)
+# first={}
+# print(first)
+# first=dict()
+# print(first)
+# person=dict(name="vedika",age=19,city="HMT")
+# print(person["city"])
+# print(person.get("name","addthe name"))
+# print(person.get("gread"))
+# print(person.get("rollnumber","key error"))
+# student = {"name": "Mina", "age": 21, "city": "Pune"}
+# student.update({"age": 23, "course":["python",{"marks":92}]})
+# print(student["course"][1]["marks"])
+# student = {"name": "Mina", "age": 21, "city": "Pune"}
+# student.pop("city")
+# print(student)
+# print(student.popitem())
+# print(student)
+# student.clear()
+# # print(student)
+# student = {"name": "Mina", "age": 21, "city": "Pune"}
+# for value in student:
+#     print(value)
+# for value in student.values():
+#     print(value)    
+# for key,value in student.items():
+#     print(key,value)
+# def prime(start,end):
+#     for num in range(end+1):
+#         if num>1:
+#             for num in range(end+1):
+#                 print(num)
+# prim"e(1,100)  
+dict={"aabccba"}
+print(dict.count("a"))
+
