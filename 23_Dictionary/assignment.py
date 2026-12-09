@@ -53,5 +53,8 @@ for name, marks in students.items():
         max_marks = marks
         topper = name
 print(topper, max_marks)
+##Q-12
+info={'Asha': {'Math': 90, 'Science': 85}, 'Ravi': {'Math': 78, 'Science': 92}}
+print(info["Ravi"]["Science"])
 
 
