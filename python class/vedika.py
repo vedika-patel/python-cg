@@ -93,6 +93,12 @@
 #             for num in range(end+1):
 #                 print(num)
 # prim"e(1,100)  
-dict={"aabccba"}
-print(dict.count("a"))
-
+# def prime(start, end):
+#     for num in range(start, end + 1):
+#         if num > 1:
+#             for i in range(2, num):
+#                 if num % i == 0:
+#                     break
+#             else:
+#                 print(num)
+# prime(1, 100)
