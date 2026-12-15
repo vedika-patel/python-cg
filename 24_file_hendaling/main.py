@@ -44,4 +44,43 @@
 ##Q-9
 # with open("24_file_hendaling/destination.txt", "x", encoding="utf-8") as file:
 #     file.writelines(["Learning Python\n","\n","File handling is useful"])
+##Q-11
+# with open("24_file_hendaling/numbers.txt", "x") as file:
+#     with open("even.txt", "w") as even:
+#         with open("odd.txt", "w") as odd:
+#             for line in file:
+#                 line = line.strip()
+#                 if line == "":
+#                     continue
+#                 num = int(line)
+#                 if num % 2 == 0:
+#                     even.write(str(num) + "\n")
+#                     print("Even:", num)
+#                 else:
+#                     odd.write(str(num) + "\n")
+#                     print("Odd:", num)
+# print("Files created successfully!")
+##Q-12
+# file = open("24_file_hendaling/raw.txt", "r", encoding="utf-8")
+# print(file.read())
+# with open("24_file_hendaling/clen.txt","x",encoding="utf-8") as file:
+#     file.writelines(["python\n","git\n","HTML"])
+#     print("file create successfully")
+# file.close()
+##Q-13
+# with open('24_file_hendaling/message1.txt', 'r', encoding='utf-8') as file:
+#     count = 0
+#     for line in file:
+#         if "python" in line:
+#             count += 1
+#     print("Occurrences:",count)
+##Q-14
+# with open("24_file_hendaling/marks1.txt","r",encoding="utf-8") as file:
+#     print(file.read())
+#     count=0
+#     with open("24_file_hendaling/result.txt","x",encoding="utf-8")as file:
+#         file.writelines(["Rahul pass\n","Priya Fail\n","Amit pass\n","Neha pass"])
+##Q-15
+# with open("24_file_hendaling/diary.txt","a",encoding="utf-8")as file:
+#     file.write("\nDay 2: Learned file handling")
 
