@@ -42,6 +42,6 @@
 #     else:
 #         file.write("No marks available\n")
 ##Q-9
-# with open("24_file_hendaling/destination.txt", "x", encoding="utf-8") as file:
-#     file.writelines(["Learning Python\n","\n","File handling is useful"])
-##Q-10
+with open("24_file_hendaling/destination.txt", "x", encoding="utf-8") as file:
+    file.writelines(["Learning Python\n","\n","File handling is useful"])
+
