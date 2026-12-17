@@ -45,7 +45,7 @@
 # with open("24_file_hendaling/destination.txt", "x", encoding="utf-8") as file:
 #     file.writelines(["Learning Python\n","\n","File handling is useful"])
 ##Q-11
-# with open("24_file_hendaling/numbers.txt", "x") as file:
+# with open("24_file_hendaling/numbers.txt", "r") as file:
 #     with open("even.txt", "w") as even:
 #         with open("odd.txt", "w") as odd:
 #             for line in file:
