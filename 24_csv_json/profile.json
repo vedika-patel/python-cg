@@ -1,1 +1,8 @@
-{"name": "Ravi", "skills": ["Python", "Git"], "active":true}
+{
+    "name": "Ravi",
+    "skills": [
+        "Python",
+        "Git"
+    ],
+    "active": true
+}

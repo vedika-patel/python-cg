@@ -1,0 +1,15 @@
+{
+    "products": {
+        "P101": {
+            "name": "Pen",
+            "quantity_sold": 8,
+            "revenue": 80
+        },
+        "P102": {
+            "name": "Notebook",
+            "quantity_sold": 2,
+            "revenue": 100
+        }
+    },
+    "total_revenue": 180
+}
