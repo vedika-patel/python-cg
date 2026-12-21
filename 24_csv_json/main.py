@@ -131,53 +131,7 @@
 #         summary[department]["total_salary"] += salary
 # with open("24_csv_json/summary.json", "w") as file:
 #     json.dump(summary, file, indent=4)
-##Q-14
-# import json
-# import csv
-# with open("24_csv_json/results.json", "r") as file:
-#     students = json.load(file)
-# with open("24_csv_json/report.csv", "w", newline="") as file:
-#     writer = csv.writer(file)
-#     writer.writerow(["name", "total", "average", "result"])
-#     for student in students:
-#         name = student["name"]
-#         marks = student["marks"]
-#         total = sum(marks.values())
-#         average = total / len(marks)
-#         if all(mark >= 40 for mark in marks.values()):
-#             result = "Pass"
-#         else:
-#             result = "Fail"
-#         writer.writerow([name, total, f"{average:.2f}", result])
-##Q-15
-# import json
-# import csv
-# with open("24_csv_json/products.json", "r") as file:
-#     products = json.load(file)
-# report = {}
-# total_revenue = 0
-# with open("24_csv_json/sales.csv", "r") as file:
-#     reader = csv.DictReader(file)
-#     for row in reader:
-#         product_id = row["product_id"]
-#         quantity = int(row["quantity"])
-#         name = products[product_id]["name"]
-#         price = products[product_id]["price"]
-#         if product_id not in report:
-#             report[product_id] = {
-#                 "name": name,
-#                 "quantity_sold": 0,
-#                 "revenue": 0
-#             }
-#         report[product_id]["quantity_sold"] += quantity
-#         revenue = price * quantity
-#         report[product_id]["revenue"] += revenue
-#         total_revenue += revenue
-# with open("24_csv_json/sales_report.json", "w") as file:
-#     json.dump({
-#         "products": report,
-#         "total_revenue": total_revenue
-#     }, file, indent=4)
+
     
 
     
