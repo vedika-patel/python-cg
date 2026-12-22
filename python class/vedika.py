@@ -102,3 +102,20 @@
 #             else:
 #                 print(num)
 # prime(1, 100)
+# try:
+#     num=int(input("enter the num:"))
+#     num1=int(input("enter the num1:"))
+#     c=num/num1
+# except ValueError as error:
+#     print("Error:",error)
+# except ZeroDivisionError as error:
+#     print("Error:",error) 
+# else:
+#     print("Result:",c)       
+# finally:
+#     print("program finished!")
+try:
+    with open("students.txt", "r", encoding="utf-8") as file:
+        print(file.read())
+except FileNotFoundError:
+    print("Student file not found")
