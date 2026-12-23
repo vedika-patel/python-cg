@@ -114,8 +114,10 @@
 #     print("Result:",c)       
 # finally:
 #     print("program finished!")
-try:
-    with open("students.txt", "r", encoding="utf-8") as file:
-        print(file.read())
-except FileNotFoundError:
-    print("Student file not found")
+# try:
+#     with open("students.txt", "r", encoding="utf-8") as file:
+#         print(file.read())
+# except FileNotFoundError:
+#     print("Student file not found")
+
+
