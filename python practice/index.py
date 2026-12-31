@@ -258,4 +258,6 @@
 # requested = {'book', 'pen','marker', 'scale', 'folder'}
 # print(available|requested)
 # print(available&requested)
-# print(len(available|requested))
+
+
+    

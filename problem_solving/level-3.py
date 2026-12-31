@@ -44,6 +44,20 @@
 #     n //= 10
 # print(sign * rev)
 ##Q-25
+# num=int(input("enter the number:"))
+# orignal=num
+# rev=0
+# while num>0:
+#     digit=num%10
+#     rev=rev*10+digit
+#     num=num//10
+# if orignal==rev:
+#     print("true")
+# else:
+#     print("false") 
+# ##Q-26
+# num=int(input("enter the number:"))
+
 
 
 
